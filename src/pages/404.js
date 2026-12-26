@@ -1,14 +1,11 @@
 import React from "react"
 
-import Layout from "../components/layout"
+import IndexPage from "./index"
 import Seo from "../components/seo"
 
-const NotFoundPage = () => (
-  <Layout>
-    <Seo title="404: Not found" />
-    <h1>NOT FOUND</h1>
-    <p>You just hit a route that doesn&#39;t exist... the sadness.</p>
-  </Layout>
-)
+// Unknown URLs, including old ones, show the same logo-only page as the home page.
+const NotFoundPage = () => <IndexPage />
+
+export const Head = () => <Seo />
 
 export default NotFoundPage
