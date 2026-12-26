@@ -1,0 +1,2 @@
+"use strict";(self.webpackChunkcarta=self.webpackChunkcarta||[]).push([[125],{3331:function(e,t,a){a.r(t),a.d(t,{Head:function(){return l}});var n=a(6540),u=a(6633),c=a(7528);const l=()=>n.createElement(c.A,null);t.default=()=>n.createElement(u.default,null)}}]);
+//# sourceMappingURL=component---src-pages-404-js-667dd263bbec4954119f.js.map
